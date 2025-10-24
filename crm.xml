@@ -1,0 +1,7 @@
+<suite name="OrangeHRM Test Suite">
+    <test name="Login and Admin Tests">
+        <classes>
+            <class name="tests.OrangeHRMTest"/>
+        </classes>
+    </test>
+</suite>
